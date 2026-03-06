@@ -1,0 +1,29 @@
+# Environment files with secrets
+.env
+*.env
+!*.env.template
+
+# Docker volumes
+postgres-data/
+redis-data/
+pgadmin-data/
+
+# Backup files
+*.sql
+*.rdb
+backup/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
